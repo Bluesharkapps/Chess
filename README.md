@@ -1,7 +1,7 @@
 Privacy Policy for Chess
 
 Developer: Bluesharkapps
-Last updated: 22 Nov 2026
+Last updated: 5 Dec 2026
 
 Chess ("the app") is a chess game you can play against the computer, or against a friend on a nearby device over Bluetooth or Wi-Fi. This policy explains what the app does with your information.
 
